@@ -1,0 +1,24 @@
+{
+  "name": "free-gift-code-generator",
+  "version": "1.0.0",
+  "description": "A flexible and powerful gift code generator with multiple format options",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "gift-code": "./cli.js"
+  },
+  "scripts": {
+    "start": "node cli.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "gift-code",
+    "voucher",
+    "coupon",
+    "code-generator",
+    "promo-code"
+  ],
+  "author": "904044",
+  "license": "MIT",
+  "dependencies": {}
+}

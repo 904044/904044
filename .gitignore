@@ -1,0 +1,9 @@
+node_modules/
+*.log
+*.txt
+*.csv
+*.json
+*.html
+!package.json
+.DS_Store
+.env
