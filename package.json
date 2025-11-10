@@ -1,0 +1,20 @@
+{
+  "name": "giftgen",
+  "version": "1.0.0",
+  "description": "CLI tool to generate custom gift codes",
+  "main": "src/index.js",
+  "bin": {
+    "giftgen": "bin/giftgen.js"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node bin/giftgen.js"
+  },
+  "keywords": [
+    "gift",
+    "code",
+    "generator"
+  ],
+  "author": "",
+  "license": "MIT"
+}
